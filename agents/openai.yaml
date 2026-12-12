@@ -1,0 +1,7 @@
+interface:
+  display_name: "Everything 文件搜索"
+  short_description: "通过 ES 查询本地文件，支持正则、组合筛选，仅在明确要求时搜索内容"
+  default_prompt: "使用 $everything-search 查找本地文件，默认查询文件名和路径，需要时使用正则表达式。"
+
+policy:
+  allow_implicit_invocation: true
